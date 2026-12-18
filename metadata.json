@@ -1,0 +1,6 @@
+{
+  "name": "ApexMind - Sucesso & Mentalidade Shorts",
+  "description": "Feed vertical infinito de vídeos de sucesso, mentalidade, estoicismo e filosofia com armazenamento offline e PWA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
